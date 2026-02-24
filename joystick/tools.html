@@ -1,0 +1,978 @@
+<html>
+
+<head>
+
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay":"on","unmuteOverlay":"hidden","showSwfDownload":true};</script>
+
+
+
+
+<!-- End Wayback Rewrite JS Include -->
+
+
+<link rel="SHORTCUT ICON" href="nav/joyicon.ico"/>
+
+
+<title>Joystick Controller - Tools and Other Parts</title>
+
+<!-- Joystick controller pages authored by slagcoin. -->
+<meta name="author" content="slagcoin"/>
+<meta name="keywords" content="joystick controller, stick, stik, joystick, joysticks, controller, arcade controller, arcade stick, arcade, custom joystick, custom controller, custom stick, custom, homemade controller, homemade joystick, homemade stick, built, control, controls, arcade controls, arcade button, arcade buttons, button, buttons, arcade pushbutton, arcade pushbuttons, pushbuttons, pushbutton, happ, sanwa, seimitsu, competition, jlf, jlw, ls-32, ls-33, ls-40, ls-55, pcb, American, Japanese, part, parts, microswitch"/>
+<meta name="description" content="Site that gives information on arcade parts and home joystick controllers."/>
+<meta name="revised" content="February 24, 2009"/>
+
+</head>
+
+<!-- Page style; background color has about 50% less of the darkness of the corresponding navigation icon. -->
+<body style="font-family:verdana,helvetica,arial,georgia,times new roman,new courier;font-size:10pt;background-color:#FF9999">
+
+<!-- Navigation images copied to each section because iframes are a pain.-->
+<p>
+<a href="introduction.html"><img style="border-width:1px;border-color:black" src="nav/intro.png" width="100" height="100" alt="Introduction"/></a><a href="pad.html"><img style="border-width:1px;border-color:black" src="nav/pad.png" width="100" height="100" alt="The Joystick Vs The Control Pad"/></a><a href="basic.html"><img style="border-width:1px;border-color:black" src="nav/basic.png" width="100" height="100" alt="Basic Parts"/></a><a href="joystick_components.html"><img style="border-width:1px;border-color:black" src="nav/component.png" width="100" height="100" alt="Joystick Components"/></a><a href="attributes_brands.html"><img style="border-width:1px;border-color:black" src="nav/joys.png" width="100" height="100" alt="Joystick and Button Attributes and Brand Parts"/></a><a href="restrictors.html"><img style="border-width:1px;border-color:black" src="nav/gate.png" width="100" height="100" alt="Joystick Engagements and Restrictors"/></a><a href="layout.html"><img style="border-width:1px;border-color:black" src="nav/layout.png" width="100" height="100" alt="Panel Layout"/></a><a href="tools.html"><img style="border-width:1px;border-color:black" src="nav/tool.png" width="100" height="100" alt="Tools and Other Parts"/></a><a href="mounting_layering.html"><img style="border-width:1px;border-color:black" src="nav/layer.png" width="100" height="100" alt="Panel Mounting and Layering"/></a><a href="box.html"><img style="border-width:1px;border-color:black" src="nav/box.png" width="100" height="100" alt="Controller Box"/></a><a href="pcb_wiring.html"><img style="border-width:1px;border-color:black" src="nav/pcb.png" width="100" height="100" alt="PCB and Wiring"/></a><a href="decoration.html"><img style="border-width:1px;border-color:black" src="nav/decor.png" width="100" height="100" alt="Material and Decoration"/></a><a href="example1.html"><img style="border-width:1px;border-color:black" src="nav/one.png" width="100" height="100" alt="Example Ingredients"/></a><a href="example2.html"><img style="border-width:1px;border-color:black" src="nav/two.png" width="100" height="100" alt="Example Detailed Controller Build"/></a><a href="example3.html"><img style="border-width:1px;border-color:black" src="nav/three.png" width="100" height="100" alt="Example Summarized Controller Builds"/></a><a href="brand_controllers.html"><img style="border-width:1px;border-color:black" src="nav/cont.png" width="100" height="100" alt="Brand and Custom Arcade Controller Makers"/></a><a href="references.html"><img style="border-width:1px;border-color:black" src="nav/misc.png" width="100" height="100" alt="Links and References"/></a><a href="../joystick.html"><img style="border-width:1px;border-color:black" src="nav/home.png" width="100" height="100" alt="Front Page"/></a>
+</p>
+<!-- End copied navigation images. -->
+
+<!-- Table to give page better layout; divided for standard background. -->
+<table border="0" width="800" align="center">
+<div style="background-color:white">
+
+<!-- Top divider sharing color of navigation box. -->
+<div style="border-width:2;border-style:solid;border-color:black;background-color:#FF0000"><p></p></div>
+
+<!-- Margins smaller than the backgrounds for better layout. -->
+<div style="margin-left:25;margin-right:25">
+
+<!-- Navigation box and head title. -->
+<p>
+<img src="nav/tool.png" style="margin-right:30;margin-bottom:30" width="100" height="100" align="left" border="1"/>
+<h1 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier">Tools and Other Parts</h1>
+</p>
+
+<a name="***TOOLS_AND_OTHER_PARTS***"/>
+
+<p>
+For safe and proper use, follow the instructions provided for your tools and parts.
+</p>
+
+<p>
+Many tools (especially routers and soldering tools) have a bit of a learning curve and take a bit of practice to use well.  If you are new to a device (or experienced and wanting to be certain), find inexpensive things (like some scrap wood or extra wires) to test a device or technique before using it on something more expensive or essential.  There is no need to practice on the controller itself.  The level of precision in using your tools will determine how well your designs come together.
+</p>
+
+<p>
+There is an enormous variety of tools and parts that can be used in making a custom controller.  I do not intend to cover everything that has a possible use in making a controller.  I will try to center on tools and parts that will have a common application.
+</p>
+
+<p>
+Some of these tools and parts are more necessary or useful than others in building a custom controller.  This section notes the use of each.
+</p>
+
+<p>
+Contents<br/>
+<a href="#GENERAL_SAFETY_AND_SAFETY_GEAR_AND_ORGANIZATION">General Safety and Safety Gear and Organization</a><br/>
+<a href="#FASTENERS">Fasteners</a><br/>
+&nbsp;&nbsp;<a href="#SCREWS_AND_BOLTS">Screws and Bolts</a><br/>
+&nbsp;&nbsp;<a href="#NUTS_AND_WASHERS">Nuts and Washers</a><br/>
+&nbsp;&nbsp;<a href="#CORNER_BRACES">Corner Braces</a><br/>
+&nbsp;&nbsp;<a href="#DOWELS">Dowels</a><br/>
+&nbsp;&nbsp;<a href="#GLUE">Glue</a><br/>
+&nbsp;&nbsp;<a href="#Clamps">Clamps</a><br/>
+&nbsp;&nbsp;<a href="#Tape">Tape</a><br/>
+<a href="#HAND_TOOLS">Hand Tools</a><br/>
+&nbsp;&nbsp;<a href="#SANDPAPER">Sandpaper</a><br/>
+&nbsp;&nbsp;<a href="#SCREWDRIVER">Screwdriver</a><br/>
+&nbsp;&nbsp;<a href="#WOOD_CHISEL">Wood Chisel</a><br/>
+&nbsp;&nbsp;<a href="#PENCIL_/_MARKER">Pencil / Marker</a><br/>
+&nbsp;&nbsp;<a href="#BRUSH">Brush</a><br/>
+&nbsp;&nbsp;<a href="#PLIERS">Pliers</a><br/>
+&nbsp;&nbsp;<a href="#WRENCH">Wrench</a><br/>
+&nbsp;&nbsp;<a href="#PLASTIC_CUTTING_KNIFE">Plastic Cutting Knife</a><br/>
+&nbsp;&nbsp;<a href="#UTILITY_KNIFE">Utility Knife</a><br/>
+&nbsp;&nbsp;<a href="#MEASURING_TOOL_/_STRAIGHT_EDGE">Measuring Tool / Straight Edge</a><br/>
+&nbsp;&nbsp;<a href="#HAND_SAW">Hand Saw</a><br/>
+<a href="#POWER_TOOLS">Power Tools</a><br/>
+&nbsp;&nbsp;<a href="#CIRCULAR_SAW">Circular Saw</a><br/>
+&nbsp;&nbsp;<a href="#TABLE_SAW">Table Saw</a><br/>
+&nbsp;&nbsp;<a href="#MITER_SAW_/_CHOP_SAW">Miter Saw / Chop Saw</a><br/>
+&nbsp;&nbsp;<a href="#JIGSAW_/_ROTARY_SAW">Jigsaw / Rotary Saw</a><br/>
+&nbsp;&nbsp;<a href="#ROTARY_TOOL">Rotary Tool</a><br/>
+&nbsp;&nbsp;<a href="#BAND_SAW">Band Saw</a><br/>
+&nbsp;&nbsp;<a href="#SANDER">Sander</a><br/>
+&nbsp;&nbsp;<a href="#DRILL">Drill</a><br/>
+&nbsp;&nbsp;<a href="#DRILL_PRESS">Drill Press</a><br/>
+&nbsp;&nbsp;<a href="#DRILL_BITS">Drill Bits</a><br/>
+&nbsp;&nbsp;<a href="#ROUTER_/_LAMINATE_TRIMMER">Router / Laminate Trimmer</a><br/>
+&nbsp;&nbsp;<a href="#ROUTER_TABLE">Router Table</a><br/>
+&nbsp;&nbsp;<a href="#ROUTER_BITS">Router Bits</a><br/>
+&nbsp;&nbsp;<a href="#PLANER">Planer</a><br/>
+<a href="#ELECTRONICS">Electronics</a><br/>
+&nbsp;&nbsp;<a href="#WIRE">Wire</a><br/>
+&nbsp;&nbsp;<a href="#CABLE/WIRE_TIES">Cable/Wire Ties</a><br/>
+&nbsp;&nbsp;<a href="#WIRE_MOUNTS">Wire Mounts</a><br/>
+&nbsp;&nbsp;<a href="#WIRE_CONNECTS_AND_TERMINALS">Wire Connects and Terminals</a><br/>
+&nbsp;&nbsp;<a href="#WIRE_CUTTER/STRIPPER/CRIMPER">Wire Cutter/Stripper/Crimper</a><br/>
+&nbsp;&nbsp;<a href="#TERMINAL/BARRIER_STRIP">Terminal/Barrier Strip</a><br/>
+&nbsp;&nbsp;<a href="#JUMPER_STRIP">Jumper Strip</a><br/>
+&nbsp;&nbsp;<a href="#D-SUB/USB_CONNECTOR">D-Sub/USB Connector</a><br/>
+&nbsp;&nbsp;<a href="#SOLDER">Solder</a><br/>
+&nbsp;&nbsp;<a href="#SOLDERING_IRON">Soldering Iron</a><br/>
+&nbsp;&nbsp;<a href="#DESOLDERING_TOOL">Desoldering Tool</a><br/>
+&nbsp;&nbsp;<a href="#RESISTORS">Resistors</a><br/>
+&nbsp;&nbsp;<a href="#PROJECT_BOX/ENCLOSURE">Project Box/Enclosure</a><br/>
+&nbsp;&nbsp;<a href="#MULTIMETER">Multimeter</a><br/>
+<a href="#MISCELLANEOUS">Miscellaneous</a><br/>
+&nbsp;&nbsp;<a href="#JIGS_AND_FIXTURES_AND_TEMPLATES">Jigs and Fixtures and Templates</a><br/>
+&nbsp;&nbsp;<a href="#RUBBER_FEET/BUMPERS/GRIPPERS/PADS">Rubber Feet/Bumpers/Grippers/Pads</a><br/>
+&nbsp;&nbsp;<a href="#PRINTER">Printer</a><br/>
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="GENERAL_SAFETY_AND_SAFETY_GEAR_AND_ORGANIZATION"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">General Safety and Safety Gear and Organization</h2>
+
+<p>
+In all seriousness, the time and effort saved in taking risks is not even vaguely worth the chances of having to try to repair your body.  Before using any powerful tool or substance, you should ask yourself how it can possibly affect your eyes, ears, hands, lungs, skin, and perhaps other body parts.
+</p>
+
+<p>
+Use the proper safety gear for various devices and materials.  Safety glasses or goggles and sometimes gloves should be used with power tools and hazardous chemicals.  Ear plugs or muffs should be used with loud objects like routers and even snapping acrylic glass.  Masks and respirators and dust collectors (like attached vacuums on some power tools) should be used with dusty cutting (like MDF) and sprays.  Everything should be covered when using something generally hazardous like lacquer.  And avoid loose clothing and stray long hair.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/safe.jpg" width="496" height="250" border="0"/><br/>
+Image:  Safety glasses, ear plugs, mask, and mechanic and rubber gloves
+</div>
+
+<p>
+When using power or other dangerous tools, remember that everything centers on the augmenting part of the tool.  Make sure any part of your body does not even potentially make contact with it while you make sure the object being processed does make proper contact with it.  Rehearse and relax, do not allow the noise or vibration to fluster you, and never rush what does not need to be rushed.
+</p>
+
+<p>
+Make sure power tools are unplugged when modifying them (like changing blades or bits).  If your hands are feeding and moving toward a blade, something should stop your hands from hitting it if you slip; feed things with accessories like a push stick if your safety will be compromised.  Make sure tools are sharp and clean; dull blades can cause dangerously unexpected effects.  Be aware of kickback; tools like routers and especially the table saw can throw objects back due to dull blades, improper feeding, or irregularities in materials.
+</p>
+
+<p>
+Also, having an organized and comfortable workspace can help in doing precision work and preventing injury.  A work bench is good for just this.  If you do not have one, try to organize things nicely early on.  It will save time, bring better results, and make things much easier on you.  A lot of lighting will also be a big help.
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="FASTENERS"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">Fasteners</h2>
+
+<p>
+Loosely defined, a fastener joins objects together.  Various kinds of fasteners can be used in putting various pieces together.
+</p>
+
+<a name="SCREWS_AND_BOLTS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Screws and Bolts</h3>
+
+<p>
+Nails are not recommended for making a controller; spiral edges on screws and bolts hold things together strongly, so mainly use those instead.  Screws have a pointed tip that penetrates well, while bolts have a flat tip that takes nuts well.  Drill a hole about the size of the inner cylinder (area excluding the spirals) before inserting these fasteners; I recommend making holes for non-securing areas through which the screws or bolts go large enough for the spirals to slide through so that surfaces will be more flush.  Screws and bolts are the most simple way to secure things together.
+</p>
+
+<p>
+Screws and bolts come in two types that impact how they look on the surface of where they are attached.  Some have a non-tapered head that rests on the surface.  Others have a tapered head and are meant to sink into the surface.  A drill bit with a countersink (or a larger bit with shallow use) can help in installing tapered screws and bolts.  Note that non-tapered heads can be sunk too using a flat bit.
+</p>
+
+<p>
+Bolts are often rated using the Unified Thread Standard.  I recommend using non-tapered bolts sized 8-32 (8 represents diameter and 32 the density of grooves), 10-32, or 12-32 (the largest possible) in mounting joysticks; I prefer 10-sizes for most things and 4-sizes for smaller things.  There are also millimeter standards in ISO (International Standard Organization).
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/fasteners.jpg" width="309" height="150" border="0"/>
+<img src="tools/brace.jpg" width="191" height="150" border="0"/><br/>
+Images:  Screws, bolts, nuts, and washers; Corner brace
+</div>
+
+<a name="NUTS_AND_WASHERS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Nuts and Washers</h3>
+
+<p>
+Nuts secure the ends of bolts.  These are suggested for securely mounting the joystick to the control panel.  Washers can help makes these even more secure and less likely to damage.  Washers can also be used in adjusting the height of a joystick.  There are also thread/insert nuts that give metal grooves for bolts to screw into surfaces.  And there are lock nuts that help hold bolts in place.
+</p>
+
+<p>
+Nuts and washers also often use the Unified Thread Standard or ISO too.  Make sure their numbers match the numbers for the bolts (washers do not need or use a groove density rating).
+</p>
+
+<a name="CORNER_BRACES"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Corner Braces</h3>
+
+<p>
+A corner brace is an L-shaped plate with holes for securing corner areas together.
+</p>
+
+<a name="DOWELS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Dowels</h3>
+
+<p>
+Dowels are solid cylinders usually made of wood, plastic, or metal used in interlocking two pieces with snug holes drilled for each end.  They and the meeting pieces are usually all glued together.  Their main advantage is leaving no sign of their use in the final product (like a screw hole).  Dowel plugs can be used to smooth and hide holes (even for screws).
+</p>
+
+<p>
+Precision is essential in using dowels.  Measuring and marking placements and making holes with a handheld drill alone will often have disappointing results.  A jig or some dowel centers and a drill with an accurate level guide are needed for good hidden joints; a drill press does the work even better.  Use dowel joints sparingly as many of them can work against each other in bringing things together.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/dowels.jpg" width="244" height="150" border="0"/>
+<img src="tools/glues.jpg" width="189" height="150" border="0"/>
+<img src="tools/clamps.jpg" width="238" height="150" border="0"/><br/>
+Images:  Dowels and dowel centers; Glues; Clamps
+</div>
+
+<a name="GLUE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Glue</h3>
+
+<p>
+Glue (which does not entirely fit the definition of a fastener) will help in permanently securing pieces together.  It should cover all portions of the areas coming together.  Unless large surfaces are being glued together, it should be used in conjunction with interlocking produced using dowels or shaping that increases surface area.  Glue can turn multiple pieces into a larger block (and often already has in the wood you purchase).  Glue can also be used to make PCB solder connections stronger.
+</p>
+
+<p>
+Wood and glue make for connections stronger than you might think; two surfaces covered with glue and joined together make a very strong connection (often the wood gives out before the glue does).  Wood glue and some other glues like resin (which actually comes from trees) are good for bringing wood together.  Clamps and/or weights should be used for drying to make stronger, more seamless bonds.  Take steps to make sure different pieces fit together well before and while gluing because, when it dries, it is permanent.
+</p>
+
+<p>
+Excess glue (which is usually a product of using an adequate amount of glue) can be messy.  Wiping it away with a dry cloth can rub it into the surface and should not be done.  Wiping it away with a damp cloth is fine if the wood is not affected by water (like softwood is).  Using a chisel or sandpaper can help get rid of it after it dries.  It is often best to use masking tape around joints before gluing to prevent much of the problem in the first place.  I like to scrape glue away before it dries using a butterknife I often wipe into a towel.
+</p>
+
+<p>
+Glue can make a more sleek design than screws, but tends to be a bit more difficult in building, and can make the controller less modifiable.  Note that there are different glues designed for other materials like acrylic too.
+</p>
+
+<a name="CLAMPS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Clamps</h3>
+
+<p>
+Clamps (also called cramps) can be considered both fasteners and hand tools.  They act as extra strong hands that hold things in a certain position and come in a large variety.
+</p>
+
+<p>
+In addition to helping glue, they can hold many objects in place to make working them easier, safer, and more exact.  In some circumstances, a piece can go out of control when it is not secured using clamps.  They can also attach other objects to use as guides in working on different pieces (ie help make jigs and fixtures).  Clamps may be more useful or essential than you think.
+</p>
+
+<p>
+Use some padding like cardboard or scrap wood on clamping points to prevent unwanted divots or other damage.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/tape.jpg" width="213" height="150" border="0"/><br/>
+Image:  Masking and double-sided tape
+</div>
+
+<a name="TAPE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Tape</h3>
+
+<p>
+A couple different forms of tape can be a huge help.
+</p>
+
+<p>
+Masking tape masks surfaces from things like glue, finish, and abrasives.  It makes cleaning glue easier.  It protects areas to which you do no want to add a finish; it can make patterns when painting.  And it can protect completed spots from sanding and sawing.  Plus it can be used to make labels.
+</p>
+
+<p>
+Double-sided (double-stick) tape has adhesive on both sides of the tape.  It is great for attaching templates and assuring things stay in desired locations.  You can imagine double-sided tape as a kind of clamp.  You may be surprised how strong it can be, and learn that not much is usually needed.  Once you start using it, you may wonder how you ever went without it, and why it is not a more common product.
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="HAND_TOOLS"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">Hand Tools</h2>
+
+<p>
+Unlike power tools, hand tools are powered by hand.
+</p>
+
+<p>
+The most commonly recommended hand tools for making a controller, in no specific order, include sandpaper (and a sanding block), screwdrivers (a smaller phillips, a medium phillips, and a smaller slotted), clamps (of various sizes for various needs), needle-nose pliers (medium size), and a pencil and a measuring tool (like a quality ruler).
+</p>
+
+<a name="SANDPAPER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Sandpaper</h3>
+
+<p>
+Sandpaper smooths pieces and finishes, helps in refining the dimensions of cuts, and can be used for slow general shaping like contouring.  Start with heavier grit for bulk shaving, then use fine grit for a smooth finish.  Sand with the grain of the wood to prevent scratching.  In finishes, it is used between and after coats for extra smoothness and shine; you may want to wet the paper in finishing to rinse away sticky substances.
+</p>
+
+<p>
+Sandpaper comes in various grades, the higher the number, the finer the sanding.  Use 40-120 grit in early smoothing and shaping (a lower number in more substantial shaping), and 150-320 grit in smoothing and finishing (350+ for more serious finishing).
+</p>
+
+<p>
+To make even and strong sanding, the back of the paper should cover something hard and flat (like some scrap wood or a sanding block); sanding with the paper on something solid is much faster and more even than going by hand.  A power sander (which comes in a few varieties) can speed up the process substantially, but is not necessary.  Do not rely on sanding for substantial resizing of pieces; exact cutting from other tools is usually needed for this.
+</p>
+
+<p>
+For more powerful hand grinding, look into files, rasps, and scrapers.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/sandpaper.jpg" width="228" height="150" border="0"/>
+<img src="tools/screwdrivers.jpg" width="267" height="150" border="0"/><br/>
+Images:  Sandpaper and a sanding block; Screwdrivers
+</div>
+
+<a name="SCREWDRIVER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Screwdriver</h3>
+
+<p>
+A screwdriver inserts and removes screws and bolts.  They come in different sizes and shapes.  The two main shapes for making and modifying a controller are slotted (flathead) and phillips (plus-shaped).
+</p>
+
+<p>
+In addition to putting the controller panel and box together, you may need one for extracting a PCB or using a terminal strip.  Screwdrivers help modify joysticks as well (like in opening housing and removing an e-ring); they also help secure tops to Sanwa and Seimitsu joysticks.  They also often modify other tools, especially power tools.  Some drill bits can substitute for screwdrivers.  Lefty loosy (counter-clockwise), righty tighty (clockwise).
+</p>
+
+<a name="WOOD_CHISEL"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wood Chisel</h3>
+
+<p>
+A wood chisel is a thick, sharpened blade used in direct, simple cutting of wood.  It can be used in tweaking dimensions, decorating, removing excess glue, and squaring curved corners left by routers.  Chisels are made very sturdy and sharp; be very careful when handling one.
+</p>
+
+<a name="PENCIL_/_MARKER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Pencil / Marker</h3>
+
+<p>
+A pencil or marker can mark where cuts are being made as well as label notes; note and cutting marks can make working pieces much easier.
+</p>
+
+<a name="BRUSH"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Brush</h3>
+
+<p>
+A brush spreads things like paint, oil, stain, varnish, and glue that does not come in a spray.  Make sure the brush is meant for use with whatever substance it is spreading.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/chisel.jpg" width="56" height="150" border="0"/>
+<img src="tools/pencil.jpg" width="67" height="150" border="0"/>
+<img src="tools/brush.jpg" width="54" height="150" border="0"/>
+<img src="tools/pliers.jpg" width="75" height="150" border="0"/>
+<img src="tools/wrench.jpg" width="55" height="150" border="0"/>
+<img src="tools/cutter.jpg" width="297" height="150" border="0"/><br/>
+Images:  Wood chisel; Pencil and marker; Brush; Pliers; Wrench; Plastic cutting knife
+</div>
+
+<a name="PLIERS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Pliers</h3>
+
+<p>
+Pliers are used to put a strong pinch and leverage on things.  Different kinds are used for removing and replacing joystick retaining clips.  They quite possibly will not be necessary in making a joystick controller, but some events, like some working with wires or tightening nuts and bolts, may come along.
+</p>
+
+<a name="WRENCH"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wrench</h3>
+
+<p>
+A wrench generally secures or removes nuts and bolts.  Might need one or some pliers for mounting the joystick.
+</p>
+
+<a name="PLASTIC_CUTTING_KNIFE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Plastic Cutting Knife</h3>
+
+<p>
+A plastic cutting knife helps in cutting acrylic glass.  It should be used in conjunction with a metal straight edge.
+</p>
+
+<a name="UTILITY_KNIFE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Utility Knife</h3>
+
+<p>
+A utility knife holds a shaped razor blade.  They are good for cutting paper for the background or separating solder connections on a PCB.
+</p>
+
+<a name="MEASURING_TOOL_/_STRAIGHT_EDGE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Measuring Tool / Straight Edge</h3>
+
+<p>
+Measuring objects will be necessary in getting the right proportions.  A straight edge will help draw straight lines; a sturdy one can help in cutting acrylic glass.
+</p>
+
+<p>
+Some enhanced measuring devices include the framing square and combination square.  A framing square (also called a carpenter square) is an L-shaped ruler used for placing things at right angles.  A combination square is a ruler with a sliding and locking right and 45-degree angle piece.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/exacto.jpg" width="179" height="150" border="0"/>
+<img src="tools/measure.jpg" width="195" height="150" border="0"/>
+<img src="tools/saw.jpg" width="355" height="150" border="0"/><br/>
+Images:  Utility knives; Measuring tape and combination square; Hand saw
+</div>
+
+<a name="HAND_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Hand Saw</h3>
+
+<p>
+A saw will cut pieces to the proper dimensions and comes in many varieties.  Measure twice, cut once.  Cutting a slight excess (that can be sanded away) is better than cutting short.
+</p>
+
+<p>
+Hand saws are the most simple form of saws; they basically have a blade attached to a handle.  Examples include wood saws and hack saws.  Hand saws often take many times longer to use than power saws, and tend to be less accurate, but are substantial less expensive.  Using a makeshift jig can help a lot.  If the blade starts getting stuck as you saw, it probably means that the piece being cut is bending in on the blade and needs more support.
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="POWER_TOOLS"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">Power Tools</h2>
+
+<p>
+A power tool has a motor to give it extra strength.
+</p>
+
+<p>
+The three most commonly recommended power tools in making controllers, in no specific order, are the table saw, the drill press, and the router.  The table saw is best for quickly and accurately cutting boards to the proper proportions.  The drill press is best for adding precise holes for buttons and fasteners.  The router is best for mounting joysticks and contouring edges.  These three power tools will cover most power tool needs, but substitutes (to various extents) can be found.  Note that each of these tools (partially excluding the router) is attached to some form of a table.
+</p>
+
+<a name="CIRCULAR_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Circular Saw</h3>
+
+<p>
+A circular saw is a spinning disc of blades or other abrasives that are very effective and powerful at cutting lines.  Various discs for cutting various materials in various ways are available.  The circular saw is probably the most dangerous tool in woodworking, so strong safety should be noted.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/circular.jpg" width="218" height="150" border="0"/><br/>
+Image:  Circular saw
+</div>
+
+<a name="TABLE_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Table Saw</h3>
+
+<p>
+A table saw is a circular saw built into a slot in a table that effectively cuts pieces to the proper dimensions; it is the most fundamental tool of modern woodworking for its ability to do quick, accurate, and substantial shaping.  Safety must be very strongly noted when using a table saw.  Use the blade guard, anti-kickback pawls, and riving knife, especially if you are new to table saws.  If a piece binds, let go, back away, and turn off the saw.
+</p>
+
+<p>
+Table saws center on straight cuts.  Pieces must be fed as straight as possible to prevent them from binding on the saw blade, the most noted side effect being kickback.  Kickback throws the piece back since the blade moves in that direction.  But kickback is just one of many problems from not feeding pieces straight, including jamming, uneven and crooked cuts, scuffmarks, and burning.  To ensure quality and safe straight cuts, the rip fence and miter slot need to be aligned parallel to the blade.  You will likely need a framing square and/or combination square for setting your saw properly.  Pieces fed into a table saw should always be held against either the rip fence or the miter path, and never both.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/parallel.png" width="241" height="150" border="0"/><br/>
+Image:  Using a square to set the blade and fence and miter parallel
+</div>
+
+<p>
+The rip fence is used for making long cuts of a uniform width, ie rip cuts.  Rip cuts can be the most trying on a table saw; this is where parallel and smooth feeding are the most difficult.  Make sure large panels are supported everywhere when ripping them.  I suggest cutting large panels down to size before running them in a cheap and/or small table saw using either a safer saw or having them cut at the store from which you purchase them.  Always use a push stick for thin rip cuts.  Do not push the piece directly into the side of the saw blade when doing rip cuts.
+</p>
+
+<p>
+A miter slot is a groove that runs through the table parallel to the blade slot.  They are most commonly used for the miter gauge which is used to make cross and miter cuts.  A cross cut is a 90 degree short cut while a miter cut is short and angled.  Note that rip cuts are often preferred for longer cuts because setting the miter for a precise uniform width can be difficult.  To square the miter gauge, run a framing square against it and the blade or fence.  But miter slots can also be used for some of the best jigs, including the sled.  Sleds are easy to build as they are just a panel with a tred(s) attached to the bottom to run most the way through the saw blade; a board is usually attached on top of the sled at 90 degrees (cross cut sled) or an angle (miter cut sled).  Sleds can be made to run through the miter slot or along the rip fence.  Sleds in table saws can do many cuts very nicely, can prevent chipout, and are the best tools for making precision miter joints.
+</p>
+
+<p>
+In most table saws, the saw blade can be slanted so objects can be cut at an angle using a bevel gauge.  A table saw can also be used to cut dado grooves like those used in some joints.  Circular saw blades with more and/or thinner teeth are used for smoother, shorter cuts (like cross cuts and acrylic), while fewer and/or thicker teeth are used for more power (like rip cuts).   The need for a table saw can be avoided using pre-cut materials or other cutting tools, but it is the most effective of the saws.
+</p>
+
+<a name="MITER_SAW_/_CHOP_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Miter Saw / Chop Saw</h3>
+
+<p>
+A miter saw (chop saw is very similar) is a precision, suspended, levered circular saw that plunges to cut.  It is best for cutting thin long boards to specific lengths at specific angles, usually 45 or 90 degrees.  In regards to building a controller, a table saw can do everything a miter saw can, and do it better.  Do not rely on a miter saw for cutting panels.
+</p>
+
+<p>
+Another version of the anchored circular saw is the radial arm saw.  It suspends on a straight track and can do long cuts nicely, but it also is not as versatile as the table saw.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/miter.jpg" width="148" height="150" border="0"/>
+<img src="tools/jigsaw.jpg" width="184" height="150" border="0"/>
+<img src="tools/rotary.jpg" width="177" height="150" border="0"/><br/>
+Images:  Miter saw; Jigsaw; Rotary saw
+</div>
+
+<a name="JIGSAW_/_ROTARY_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Jigsaw / Rotary Saw</h3>
+
+<p>
+A jigsaw has a fast-pivoting (reciprocating) saw blade and is good for cutting shapes and holes.  A rotary saw is a spinning cutter that makes more precise shapes holes. They are not as good as using a table saw or router in controller building, but they are an option in cutting boards and mounting the joystick and strengthening the control panel.
+</p>
+
+<a name="ROTARY_TOOL"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Rotary Tool</h3>
+
+<p>
+A rotary tool is a miniature mixture between a rotary saw, a router, and a drill.  The best-known version is Dremel.  With many different bits, this tool can be used for smaller work, but often cannot substitute for much of the work of larger tools.  A rotary tool can come in handy for smaller carving, drilling, and buffing, especially on the PCB.
+</p>
+
+<a name="BAND_SAW"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Band Saw</h3>
+
+<p>
+A band saw is a long blade that flexes sideways and forms a hoop; in a machine, it is looped around a wheel above and a wheel below the cutting area.  It is another fundamental tool in woodworking, but is definitely not necessary in making a controller.  It cuts perpendicular to the piece placed flat on its stand (which can be slanted).  Its main use is in freehand work, especially curved cutting.  Since the ends are connected, it cannot cut holes.  It can function like a table saw, but needs a good fence and miter slot which most do not have.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/dremel.jpg" width="228" height="150" border="0"/>
+<img src="tools/sander.jpg" width="214" height="150" border="0"/><br/>
+Images:  Dremel tool; Sander
+</div>
+
+<a name="SANDER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Sander</h3>
+
+<p>
+A sander adds power to sandpaper by vibrating, spinning, conveying, and/or oscillating it.  It is faster, but can be less exact than simple hand sanding.  If you have tools that cut things precisely and in various ways, a sander will be unnecessary.  Power stablized sanders can do a fairly exact job in substantial shaping.
+</p>
+
+<a name="DRILL"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Drill</h3>
+
+<p>
+A drill will be essential in building your controller.  It should be used for making holes before entering screws or bolts to prevent warping of pieces and make it easier.  The drill is necessary for making the holes in the control panel for the buttons.  A drill can also be used for making holes in which to insert dowels to hold boards together.  It can help in soldering wire to a PCB (using a thin, strong drill bit).  And it can be used to make a hole through which to run the cord.
+</p>
+
+<p>
+I recommend spending a moderate amount more to get a drill press over a handheld drill.  If you do not want a drill press, I recommend getting one with leveling indicators to help in making better perpendicular holes; you can also run the drill along a square piece of scrap wood to ensure perpendicular entry.  Plus, when using a handheld drill, I recommend making divots (like with a hammer and small nail) first to help guide the drill into the exact location.  You can use tape on the drill bit to ensure drilling the proper depth.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/drill.jpg" width="323" height="150" border="0"/><br/>
+Image:  Handheld drill
+</div>
+
+<a name="DRILL_PRESS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Drill Press</h3>
+
+<p>
+The bigger, stronger, more accurate version of a drill is the drill press.  It ensures an accurate angle of entry and can go through stronger materials.  It has a table (which can often be angled) to which objects can be clamped, and often should be; it is very possible for the drill bit to bind in the piece and send it spinning rapidly, and unclamped items can vibrate causing rippled cuts or can push causing crooked cuts.  The drill press can be regarded as a "table drill".  A handheld drill cannot substitute for the strength, ease, and precision of a drill press.
+</p>
+
+<p>
+One of the main problems for drill presses is dust.  When dust is not flowing out of cuts, it can create a great deal of friction.  This friction can be hard on the drill press, drill bit, and piece being cut.  If not handled properly, dust can cause burning, drill press wear (especially in the belt), and a stuck drill bit that may never come out.  To counter dust, use bits that disperse it well (like brad-point, spade, and forstner bits in wood), and pivot in and out of drill cuts so the dust gets shed, and clean the bit when it gets buildup; if you smell or see smoke, it is a sure sign of the need to pull out.  I especially do not recommend using hole saws for cuts more than 6mm deep in a drill press.
+</p>
+
+<p>
+The more friction and/or sensitivity in the piece being cut with a given bit, the slower the drill press should be set; smaller holes in durable materials should use higher speeds, while larger holes in fragile materials should use slower speeds.  Be sure to tighten all three bit securers when changing bits.  Support the bottom of the cut with scrap wood to prevent blow out; this is especially necessary for larger hole cuts.
+</p>
+
+<p>
+Drill presses can be set to drill at a specific depth so that equal cuts can be made.  A drill press with a forstner bit can be utilized like a router to a limited extent.
+</p>
+
+<a name="DRILL_BITS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Drill Bits</h3>
+
+<p>
+Drill bits come in a large variety.  Some are just simple cylinders with spirals, while others are more elaborate so larger holes can be made without making overly large and heavy bits.  They all have a central point at the tip to guide them through.  A pilot is a small hole made to guide the central tip of subsequent larger bits and objects; pilot holes can help in accuracy and ease with strong guidance in making larger holes; pilot holes can be especially useful in making large button and joystick holes in panels.
+</p>
+
+<p>
+<b>Twist bit</b>:  Twist bits are the most simple and common drill bits.  They are pointed metal cylinders with sharp spiral grooves along the cylinder; they are best for cutting thinner holes in non-wood and non-glass materials.  Cobalt versions are best for metal.  Smaller ones (which are often called micro- and mini-bits) are great for PCB work.
+</p>
+
+<p>
+<b>Brad-point bit</b>:  Brad-point bits are ideal for drilling smaller holes in wood; they are like twist bits, but they have spurs at the tip to add more cutting along the radius, and they usually have spirals of alternating thickness that is better for funneling sawdust.  Brad-point bits should not be used on metal.  Having a good assortment of twist and brad-point bits will ensure quality pilot holes and fittings for screws and cords.
+</p>
+
+<p>
+<b>Glass and diamond grinding bits</b>:  Glass bits are simple V-shaped bits without spiral grooves.  Diamond grinding bits have a strongly textured tip.  Since spirals pull on materials, they tend to be inappropriate for working on glass and acrylic.  These bits will not pull at acrylic.
+</p>
+
+<p>
+<b>Spiral and saw bits</b>:  Spiral bits do not have blunt sides like most other drill bits have.  Because of this they can move sideways through materials.  These bits are used in rotary saws.  Saw bits tend to have more spiky sides for doing similar work.
+</p>
+
+<p>
+<b>Countersink bit</b>:  Countersink bits make uniform cone-shaped divots in which the heads on countersunk screws and bolts fit so they do not protrude on the surface.  Using a larger bit can somewhat substitute in making these divots, but countersinks do a much better job.  They especially help in making metal panels and mounting plate faces flush.  Countersinks are rated for different materials; try to get one that is rated for metal.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/drill_bits.jpg" width="524" height="150" border="0"/><br/>
+Image:  Drill bits left to right:  mini-twist, cobalt twist, brad-point, glass, diamond grinding, spiral, countersink, step, spade, spade (spurred), hole saw, forstner, forstner (spurred)
+</div>
+
+<p>
+<b>Spade bit</b>:  The spade bit is the most simple drill hole bit.  It is a flat bit with perpendicular blades of the needed diameter and a guiding pointed tip.  Like twist versus brad-point bits, spade bits can come with or without spurs at the radius.  Spurs can be more efficent in cutting wood and acrylic.  Spade bits should not be used on most metals.
+</p>
+
+<p>
+<b>Hole saw</b>:  The hole saw is a twist bit attached to a hollow cylinder of saw teeth using an arbor mandrel.  Hole saws often come with a few teeth that stick out farther than the desired radius; lightly hammer these teeth straight to cut an accurate radius.  (A hole saw with a size slightly smaller than the needed size can possibly substitute for a larger size with some teeth sticking out.)  Hole saws are the strongest and most durable hole bit.  They are the best for going through metal, and are good for going through thinner acrylic, but tend not to do well in wood due to the buildup of sawdust on the teeth.  If you use one on wood, clean it constantly.
+</p>
+
+<p>
+<b>Forstner bit</b>:  A hybrid between the spade bit and the hole saw is the forstner bit.  It has a tip that branches using blade lines to a radius lined with spaced teeth and gaps that funnel wood and dust away.  They can have teeth along the radius that stick out farther and act like spurs; if you want more flat cuts, avoid forstner bits with teeth that stick out farther than the blade filling the diameter.  They are designed for cutting wood and should not be used on metal.
+</p>
+
+<p>
+<b>Step bit</b>:  Another larger hole bit is the step bit.  It is a stepped cone of increasing sizes.  The goal in the design of this bit is to enable holes of rough sizes to be made quickly and easily.  It can cut a variety materials, but should not be used on thicker metal.  These work best on thin pieces as they will not make a uniform hole through thick pieces.
+</p>
+
+<p>
+30mm hole bits are used for making holes for standard Sanwa and Seimitsu buttons, 24mm hole bits usually for Sanwa and Seimitsu joysticks, and 1-1/8" hole bits for Happ/IL buttons and joysticks.  But a slightly smaller (sometimes bigger) hole can also often work in making these holes.
+</p>
+
+<p>
+Keep in mind you can also use router bits in a drill, but this can be dangerous as more blades can be exposed.
+</p>
+
+<a name="ROUTER_/_LAMINATE_TRIMMER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Router / Laminate Trimmer</h3>
+
+<p>
+The router is a powerful, precision, spinning carver nearly required for very high quality controller builds.  (A laminate trimmer is a smaller, weaker version.)  It carves coves in areas for more precise mounting of joysticks and buttons, it makes more interlocking options available, it adds designs along edges, and it can be used generally for much more elaborate quality designing in your controller.  Routers are often inexpensive, but the needed bits can cost a lot.  Routers work well on wood and acrylic, but are not used on metal.
+</p>
+
+<p>
+They come in two types:  A plunging router allows the cutting bit to move quickly in and out of cuts, while a fixed-base router does not have this feature.  Plunging routers are better for free working, while fixed-based routers are better for router tables.  Plunging routers can imitate a drill press in some respects.  Some routers have multiple bases and are both fixed and plunging.
+</p>
+
+<p>
+A router can assist in shaping pieces in many ways for many functions.  Using a table, a jig, and/or certain bits, it can substitute for different saws to a limited extent.  A router has nowhere near the power of many saws, so you have to understand how pieces can take blunt hits from it and make sure to accommodate them.
+</p>
+
+<p>
+Some simple tips in using a router:
+<ul>
+<li>Practice makes perfect; get some scrap wood and practice what you are going to do before trying it on something more substantial.</li>
+<li>Feed at a moderate speed to prevent rippled cuts or burning.</li>
+<li>Put a scrap piece of wood against back ends of cuts to prevent blow out.</li>
+<li>When possible, transitionally route out smaller areas a bit at a time instead of a large area all at once to make smoother, easier cuts.</li>
+</ul>
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/router.jpg" width="172" height="150" border="0"/>
+<img src="tools/table.jpg" width="207" height="150" border="0"/>
+<img src="tools/transitioning1.png" width="165" height="150" border="0"/>
+<img src="tools/transitioning2.png" width="165" height="150" border="0"/><br/>
+Images:  Router; Router table; Transitional router cutting
+</div>
+
+<a name="ROUTER_TABLE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Router Table</h3>
+
+<p>
+A router can be attached and fed through a hole in a table to help carve smooth, straight lines and make feeding a router easier and safer.  It expands on the cuts and designs capable from a router.  Use extensions like a piece of scrap wood or push stick when feeding small pieces on a table.
+</p>
+
+<p>
+A router table with a straight bit can kind of function like a table or band saw, but usually not as well.  Keep in mind, standard router bit blades are only up to about 1-1/4" (30mm) long (some standard ones are 2-1/2"/60mm) and move much more slowly through pieces than a power saw.  To make a router function like a saw, quality tools and jigs are needed.
+</p>
+
+<a name="ROUTER_BITS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Router Bits</h3>
+
+<p>
+Router bits have blades or spirals that spin and do the cutting.  There is a wide variety of router bits in many sizes.  Special router bits make specialized shaping like roundover, chamfer, rabbeting, and dovetail possible.  Store them safely so they do not bump and cause one another damage.  The two most useful bits in controller building are a thin straight bit with a trimming wheel on the shank for general shaping and templating (often called a pattern bit), and a chamfer bit for general contouring and fitting; a trimming straight bit with the wheel on the tip is also useful.
+</p>
+
+<p>
+The shank on a router bit is column that inserts and gets held in the router.  Most router bits have shanks in one of two diameters, about 1/4" or 1/2" (6mm or 12mm).  If your router can use both, 1/2" shanks tend to be preferred because they give the spinning blades more momentum and strength.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/bits.jpg" width="248" height="150" border="0"/>
+<img src="tools/router_bits.png" hspace="20" width="450" height="150" border="0"/><br/>
+Images:  Random router bits; Main variety of router bit shapes
+</div>
+
+<p>
+Many router bits have ball-bearing wheels attached as guides.  The router will rest level on top of the piece while the wheel on the bit will make contact with the side, and the blade on the bit shapes the area along the edge.  This makes a router table not necessary for contouring edges (though tables make it much easier).  Changing the size of the ball-bearings on a bit can change its type too (like, using a bigger wheel, a beading can become a roundover).
+</p>
+
+<p>
+Trimming bits can come in very handy; they are straight bits with a bearing wheel at the top and/or bottom of the blades.  Their main use is in templating.  Templating involves taking a shaped piece, attaching it to another piece, and running the wheel on the bit along the shape, thereby giving the other piece the same shape.  This can be used to cut boards to the proper length by attaching one board at the desired length to the other board.  This can also be used in making precise mounting slots, cutting acrylic to the same size as the base panel, and shaping the controller box.
+</p>
+
+<a name="PLANER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Planer</h3>
+
+<p>
+A planer shaves surfaces flat.  They come both as hand tools and power tools.  The power tool version is much faster and exact.  It can come in useful for flattening panels and other surfaces, evening boxes, and adding slants to boxes.  The jointer is an upside-down version of the planer.  A router can function like a planer using jigs and fixtures.
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="ELECTRONICS"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">Electronics</h2>
+
+<p>
+These tools and parts are used in building and organizing the electronics in a controller.  Wire and some kind of cutter and stripper will be necessary, but what else is needed will depend on the type of PCB being used and the preferences of the builder.
+</p>
+
+<a name="WIRE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wire</h3>
+
+<p>
+Wire links devices like joysticks and buttons to the PCB.  Usually wire described as "hook-up" is used for PCB work.  They have standardized thicknesses in AWG ratings; the higher the AWG, the thinner the wire.  Insulated 22-26 AWG wire is best for controller building.
+</p>
+
+<p>
+Wire comes either stranded or solid; stranded wire is made up of thinner strands of wire (like string) while solid is one solid strand.  Which to use can be a matter of preference.  Stranded wire is much more flexible making it easier to twist and less likely to break a solder point, but can fray and fall in the way.  Solid wire is more rigid and has attributes opposite to the ones noted for stranded wire.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/wire.jpg" width="200" height="150" border="0"/>
+<img src="tools/ties.jpg" width="259" height="150" border="0"/>
+<img src="tools/wire_mounts.jpg" width="249" height="150" border="0"/><br/>
+Images:  Wire; Cable ties; Wire mounts
+</div>
+
+<a name="CABLE/WIRE_TIES"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Cable/Wire Ties</h3>
+
+<p>
+Cable ties are fasteners used as cheap handcuffs by some officers, but here they will help bind and organize wires.
+</p>
+
+<a name="WIRE_MOUNTS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wire Mounts</h3>
+
+<p>
+Wire mounts are also fasteners used for organization and attach to a surface, usually holding down ties, clipping onto wires, or looping around wires.
+</p>
+
+<a name="WIRE_CONNECTS_AND_TERMINALS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wire Connects and Terminals</h3>
+
+<p>
+Wire connects and terminals will make connections between wires and terminals more secure and easy and less permanent.  They come in varieties like quick disconnects that hold on terminals, butt connectors that link wires together, and spade (fork) and ring terminals that hold under screws.  The metal faces share conductivity with the attached wire(s).  They generally use crimping tools to attach to wires, but can also be attached using solder.  Many of them are color-coded: red is 18-22 AWG, blue is 14-16 AWG, yellow is 10-12 AWG or 24-26 AWG.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/terminals.jpg" width="256" height="150" border="0"/>
+<img src="tools/cutters.jpg" width="317" height="150" border="0"/><br/>
+Images:  Terminals left to right:  female quick disconnect, butt connector, spade (fork) terminal, ring terminal; Wire cutter/strippers
+</div>
+
+<a name="WIRE_CUTTER/STRIPPER/CRIMPER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Wire Cutter/Stripper/Crimper</h3>
+
+<p>
+The wire cutter cuts the wire to the desired length, the stripper exposes the end of an insulated wire, and the crimper secures connects to wires.  One tool with all these features (which is a form of pliers) can cover most wiring needs.  Cutters/strippers tend to do their job a lot better than ones that include crimping.  An exacto knife or razor blade can do some of this work too.
+</p>
+
+<p>
+Another version of pliers are diagonal cutters.  They have blades that can cut very near a surface, which is good for cutting stray wires or other objects from a PCB.
+</p>
+
+<a name="TERMINAL/BARRIER_STRIP"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Terminal/Barrier Strip</h3>
+
+<p>
+A terminal or barrier strip (also called a block) helps organize, secure, and duplicate or converge various signals from various wires.  It uses screws to hold down wire ends (European-style) or spade or ring terminals (standard/American).  Multiple wires can be attached to single slots; this can duplicate a ground or a signal for multiple PCBs, or even take in signals from different devices using the same PCB or command.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/strips.jpg" width="210" height="150" border="0"/>
+<img src="tools/jumper.jpg" width="239" height="150" border="0"/>
+<img src="tools/dsub.jpg" width="201" height="150" border="0"/><br/>
+Images:  Terminal/barrier strips:  European-style (white), standard (black); Jumper strip; 9-Pin D-sub female and male connectors and hood
+</div>
+
+<a name="JUMPER_STRIP"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Jumper Strip</h3>
+
+<p>
+A jumper strip distributes a single signal to multiple terminals.  It uses screws to hold down spade or ring terminals.  Jumpers can often be attached to barrier strips.  This can be used for the ground signal, but connecting multiple wires to the same slot will work just as well.
+</p>
+
+<a name="D-SUB/USB_CONNECTOR"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">D-Sub/USB Connector</h3>
+
+<p>
+A D-sub (D-subminiature) or USB connector attaches to the wires in a cord and gives it plugging capabilities.  It can be used to give a controller cord and/or PCB independence.  D-sub connectors commonly come in 9-, 15-, and 25-pin versions with hoods available to cover them.  USB connectors/mounts have four or five wire locations and are much smaller.  They come in soldering or crimping versions.
+</p>
+
+<a name="SOLDER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Solder</h3>
+
+<p>
+Solder is metal that melts at low temperatures and is used to join metal surfaces.  It connects wires to an extracted PCB, wires to device switch terminals, and wires to wires.  Use rosin-core solder that comes in a very thin form to avoid adding too much.  Rosin is a form of flux, which can be purchased in a paste or liquid separately; you maybe prefer using solder without flux and adding your own flux.  Lead-free solder does not shine.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/solder.jpg" width="150" height="150" border="0"/>
+<img src="tools/solder_tool.jpg" width="272" height="150" border="0"/>
+<img src="tools/desolder.jpg" width="231" height="150" border="0"/><br/>
+Images:  Solder; Soldering iron; Desoldering tools
+</div>
+
+<a name="SOLDERING_IRON"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Soldering Iron</h3>
+
+<p>
+A soldering iron melts solder in joining metal surfaces.  In working with a PCB, use one with a thin tip and about 15-25 watts (up to 40 will also work, but can be a bit excessive).  Do not use a flash/cold soldering tool which uses an electric charge that can kill a PCB, and often has poor performance.  Be organized when soldering to avoid risky, awkward grips; getting a soldering station can help a lot.  You may want to find a thin pair of gloves to avoid getting burned.
+</p>
+
+<a name="DESOLDERING_TOOL"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Desoldering Tool</h3>
+
+<p>
+A desoldering tool helps remove solder and comes in a few forms.  It might be needed in changing a connected wire or fixing mistakes, and will be necessary in removing analog sticks.  Centering the pump form on the tip of the submerged soldering iron is an effective way to use it.  But pumps are not as effective as braid.  Disposable desoldering braid is cord of thin copper strands that mop up solder.  Simple flicking away of solder can work too.  You may need flux paste to prevent ruining the metal during desoldering.
+</p>
+
+<a name="RESISTORS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Resistors</h3>
+
+<p>
+A resistor is an electronics component that lowers voltage and current.  Resistors can help in removing bulky analog sticks, triggers, and membrane faces from PCBs.  They are rated by resistance and wattage.  Useful resistances for PCBs range usually between 1K and 10K ohms.  The smaller 1/8 and 1/6 Watt resistors (physically about the same size) are fine.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/resistors.jpg" width="170" height="150" border="0"/>
+<img src="tools/project.jpg" width="155" height="150" border="0"/>
+<img src="tools/multimeter.jpg" width="240" height="150" border="0"/><br/>
+Images:  Resistors; Project box; Multimeter
+</div>
+
+<a name="PROJECT_BOX/ENCLOSURE"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Project Box/Enclosure</h3>
+
+<p>
+A project box works as housing to secure and protect the PCB inside or outside your controller.  It contains holes to which a PCB can be secured if it modified to fit those holes.  In a sense most electronic devices are held in a type of project box.
+</p>
+
+<a name="MULTIMETER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Multimeter</h3>
+
+<p>
+A multimeter measures multiple electronic attributes like current, voltage, and resistance.  It can help in testing the properties of various electronic components and whether or not circuits are connected.  A digital multimeter is much easier to use than an analog one.
+</p>
+
+<hr style="color:#FF0000"/>
+
+<a name="MISCELLANEOUS"/>
+
+<h2 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:26">Miscellaneous</h2>
+
+<a name="JIGS_AND_FIXTURES_AND_TEMPLATES"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Jigs and Fixtures and Templates</h3>
+
+<p>
+A jig or fixture is any device used to control the movement or location of materials in relation to a tool.  Some examples include tables, miter slots, rip fences, featherboards, stop blocks, miter sleds, dowel kits, sanding blocks, straight edges, and wheels on router bits.
+</p>
+
+<p>
+There is no definitive example of a jig or fixture; they can be created and used in many ways.  Clamps (or tape) and precisely cut wood are some of the more essential objects in making jigs.  A sloped block of wood can work as a jig in helping to cut at a certain angle.  A clamped board on one or both sides of, or even above, a cutter works to guide and secure pieces being slid through the blades.  A groove in a table can work as a guiding track.  Precision holes made in a block can work to guide drilling.  The implementations of jigs are practically limitless.
+</p>
+
+<p>
+The stop block is a fixture deserving special mention.  When a block is clamped to a fence or rail or other spot, it can work as a stopping point that ensures multiple cuts are made at precisely the same distance.
+</p>
+
+<p>
+A template lays out a specific design.  Templates can be used to make exact shapes for drilling, routing, shaping, sawing, etc.  Example templates include mounting plate, joystick and button, panel, box shaping, and box clamping templates.  Mass production shops often have tons of templates around.
+</p>
+
+<p>
+When you see some elaborate design and wonder how it was done, some creative jig, fixture, and/or template is often involved.
+</p>
+
+<div style="font-size:10" align="left">
+<img src="tools/jigs.jpg" width="191" height="150" border="0"/>
+<img src="tools/bumpers.jpg" width="206" height="150" border="0"/><br/>
+Images:  Jigs and fixtures; Rubber feet
+</div>
+
+<a name="RUBBER_FEET/BUMPERS/GRIPPERS/PADS"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Rubber Feet/Bumpers/Grippers/Pads</h3>
+
+<p>
+Pretty much every electronic product meant to rest on a flat surface has rubber pieces to prevent them from sliding around or scraping the surface.  Add these to the bottom of the controller to keep it stable in use.  Avoid similar looking products that go by "gliders" or "sliders" or "slippers" or "felt pads".  Make sure to attach them near the side of the controller so they do not function as pivots.
+</p>
+
+<a name="PRINTER"/>
+
+<h3 style="font-family:arial,verdana,helvetica,georgia,times new roman,new courier;font-size:20">Printer</h3>
+
+<p>
+A printer can print images for the background in a controller; use thicker, durable or adhesive paper for this.  It can also print layouts to help in drilling.
+</p>
+
+</div>
+
+<!-- Bottom divider sharing color of navigation box. -->
+<div style="border-width:2;border-style:solid;border-color:black;background-color:#FF0000"><p></p></div>
+
+<!-- Simple bottom navigation. -->
+</p>
+<a href="mounting_layering.html"><img src="nav/next.png" hspace="25" vspace="0" align="right" border="0" alt="Next"/></a>
+<a href="layout.html"><img src="nav/back.png" hspace="25" vspace="0" align="left" border="0" alt="Back"/></a>
+<div style="font-size:10" align="center"><a href="../joystick.html"><img src="../images/sc_small.png" align="center" width="64" height="25" border="0"/></a> <br/> &copy; 2008-2009 slagcoin</div>
+</p>
+
+<br/>
+
+</div>
+
+</table>
+
+</body>
+
+</html><!--
+     FILE ARCHIVED ON 18:18:51 Jul 26, 2017 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 17:06:20 Feb 23, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.743
+  exclusion.robots: 0.026
+  exclusion.robots.policy: 0.016
+  esindex: 0.048
+  cdx.remote: 9.348
+  LoadShardBlock: 853.317 (3)
+  PetaboxLoader3.datanode: 860.307 (4)
+  PetaboxLoader3.resolve: 168.902 (2)
+  load_resource: 225.424
+-->
